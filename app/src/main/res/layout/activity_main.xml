@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido al Sistema"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona tu tipo de usuario"
+        android:textSize="14sp"
+        android:textColor="#777777"
+        android:layout_marginBottom="48dp"/>
+
+    <Button
+        android:id="@+id/btnVisitante"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="VISITANTE"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A0DAD"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnClient"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="CLIENTE"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A0DAD"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnAdministrador"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:text="ADMINISTRADOR"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#6A0DAD"/>
+
+</LinearLayout>
